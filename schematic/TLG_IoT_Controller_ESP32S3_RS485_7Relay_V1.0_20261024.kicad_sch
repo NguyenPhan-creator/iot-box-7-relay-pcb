@@ -1,0 +1,1346 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "45c90e02-47e0-461b-b25d-b363c6c70d55")
+	(paper "A4")
+	(title_block
+		(title "IoT Controller - ESP32-S3 / RS485 / 7 Relay")
+		(date "2026-10-24")
+		(rev "V1.0")
+		(company "TLG")
+	)
+	(lib_symbols
+		(symbol "IVS_SYMBOLS:Earth"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Earth"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"Earth\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global ground gnd"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Earth_0_1"
+				(polyline
+					(pts
+						(xy -0.635 -1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.127 -2.54) (xy 0.127 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Earth_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(hide yes)
+					(name "Earth"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "IVS_SYMBOLS:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 202.946 53.594)
+		(end 231.902 130.048)
+		(stroke
+			(width 0)
+			(type dash_dot)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "051a73bd-97db-43c0-92ac-71680e739161")
+	)
+	(rectangle
+		(start 69.596 53.848)
+		(end 92.71 130.556)
+		(stroke
+			(width 0)
+			(type dash_dot)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "244993d1-f514-4bcb-aa56-b9d25fe7466f")
+	)
+	(rectangle
+		(start 108.458 53.848)
+		(end 148.59 130.556)
+		(stroke
+			(width 0)
+			(type dash_dot)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3c15b9af-ef29-4bd0-a91f-328b71718c7a")
+	)
+	(rectangle
+		(start 158.75 53.848)
+		(end 191.77 113.03)
+		(stroke
+			(width 0)
+			(type dash_dot)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "63102b4c-f514-40af-9bd8-a3030e060fb6")
+	)
+	(rectangle
+		(start 18.161 139.446)
+		(end 165.481 195.58)
+		(stroke
+			(width 0.508)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "a8067632-240d-4710-a8b7-aba81530b2a7")
+	)
+	(rectangle
+		(start 69.7403 30.988)
+		(end 231.8946 46.99)
+		(stroke
+			(width 0)
+			(type dash_dot)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e64c2220-0e25-4480-9d6c-c31e3e133e35")
+	)
+	(text "TRANSCEIVER\n"
+		(exclude_from_sim no)
+		(at 165.608 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "24868440-f0a9-4184-a049-45dac114fa09")
+	)
+	(text "POWER SUPPLY"
+		(exclude_from_sim no)
+		(at 87.122 28.194 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "4de3cc41-5554-4129-b9f0-e446b39ac455")
+	)
+	(text "ESP32 S3 WROOM 1U + RS485 + DWIN-HMI + SHT31"
+		(exclude_from_sim no)
+		(at 93.345 151.13 0)
+		(effects
+			(font
+				(size 2.286 2.286)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify top)
+		)
+		(uuid "907ceba0-2263-44a2-973a-bcb295c1fad3")
+	)
+	(text "SƠ ĐỒ HỆ THỐNG"
+		(exclude_from_sim no)
+		(at 149.86 22.86 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 5 5)
+				(bold yes)
+			)
+		)
+		(uuid "b12a0c33-8450-4f6f-8f8c-24e68f2d0771")
+	)
+	(text "Model	KIT-RS485-Relay-UART-I2C\nNgõ ra 7 relay 5A/Pin\nKích thước (Dài*Rộng*Cao) Hộp Nhựa PLC 145x90x40 V1\nNguồn cấp	220VAC - 1.25A\nĐọc thẻ nhớ SD lên đến 256GB\nGiao tiếp HMI	Loại DWIN-HMI giao tiếp UART (1 Cổng)/ RS485 (1 Cổng)\nPhần mềm lập trình	Arduino IDE\nCổng lập trình	DP9/RS232 tốc độ Baud 115200\nKhả năng bảo vệ	Chống ăn mòn - chống ẩm - chống tĩnh điện"
+		(exclude_from_sim no)
+		(at 22.987 173.228 0)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 2.286 2.286)
+				(italic yes)
+				(color 132 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "b1e43be7-bf6e-48fa-b16f-f22404ed958c")
+	)
+	(text "MICROCONTROLLER"
+		(exclude_from_sim no)
+		(at 120.65 51.816 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "d7ac01c7-a6b2-4186-a9ba-0b875d31d5f9")
+	)
+	(text "INPUT "
+		(exclude_from_sim no)
+		(at 75.184 51.816 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "df5c4f65-8a36-412b-ad2a-bcef1dd53e88")
+	)
+	(text "OUPUT"
+		(exclude_from_sim no)
+		(at 207.01 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "e89bb403-8109-4736-8027-6ee49c4ee185")
+	)
+	(text "Thông số kỹ thuật board lập trình "
+		(exclude_from_sim no)
+		(at 95.631 144.526 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+				(thickness 0.762)
+				(bold yes)
+			)
+		)
+		(uuid "f2261bc1-c110-4df0-b5de-0e72f7f5dad4")
+	)
+	(no_connect
+		(at 234.95 82.55)
+		(uuid "40a61f1b-7953-43c4-9fc8-ba8d4c547c28")
+	)
+	(no_connect
+		(at 234.95 93.98)
+		(uuid "4c86c02d-0179-4c8d-a2f5-1ed3e4efa01f")
+	)
+	(no_connect
+		(at 234.95 104.14)
+		(uuid "a87aed38-e717-4ba1-9b90-4c9b409c0dc1")
+	)
+	(wire
+		(pts
+			(xy 194.31 69.85) (xy 194.31 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06eddb89-200e-463c-90af-45a8ea65a739")
+	)
+	(bus
+		(pts
+			(xy 146.05 116.84) (xy 204.47 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22e28fff-6a58-4b80-b8ca-2ad8a324c2cf")
+	)
+	(bus
+		(pts
+			(xy 91.44 66.04) (xy 110.49 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c2e13c8-25ec-45d6-9f8f-595758508667")
+	)
+	(wire
+		(pts
+			(xy 198.12 66.04) (xy 198.12 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4043eb12-fcad-4f92-a9fc-7968d968b2d9")
+	)
+	(bus
+		(pts
+			(xy 146.05 68.58) (xy 160.02 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cf649e6-22e1-4858-aeb7-cdf45f94b5b8")
+	)
+	(wire
+		(pts
+			(xy 189.23 66.04) (xy 198.12 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ebb5065-6b8d-47f1-b5d5-7bea849ac6a6")
+	)
+	(wire
+		(pts
+			(xy 194.31 85.09) (xy 204.47 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6517d43-11ba-4424-a8dd-b8eec7c1b80b")
+	)
+	(bus
+		(pts
+			(xy 146.05 120.65) (xy 204.47 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3b350ac-4f89-4ad6-b789-5809456c8a8f")
+	)
+	(wire
+		(pts
+			(xy 189.23 69.85) (xy 194.31 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b578151a-97a9-4213-bce5-b4843a84f9c2")
+	)
+	(wire
+		(pts
+			(xy 198.12 81.28) (xy 204.47 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5a5a4a1-32c7-48da-978d-42b8af371b65")
+	)
+	(wire
+		(pts
+			(xy 234.95 66.04) (xy 234.95 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed8828d3-fd7f-4094-befe-fc6a051fd864")
+	)
+	(symbol
+		(lib_id "IVS_SYMBOLS:MountingHole_Pad")
+		(at 234.95 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "21b03aab-ea20-43fc-a0dc-a44faa319767")
+		(property "Reference" "H4"
+			(at 237.49 99.0599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 237.49 101.5999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 234.95 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 234.95 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab28808e-02d6-450e-a71d-6fde2c9a08c1")
+		)
+		(instances
+			(project "TLG_IoT_Controller_ESP32S3_RS485_7Relay_V1.0_20261024"
+				(path "/45c90e02-47e0-461b-b25d-b363c6c70d55"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "IVS_SYMBOLS:MountingHole_Pad")
+		(at 234.95 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "572c13b3-1783-476a-901b-78944a54f7c5")
+		(property "Reference" "H2"
+			(at 237.49 88.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 237.49 91.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 234.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 234.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2abbe2c0-8b1a-412f-89fc-bf8c101c0d85")
+		)
+		(instances
+			(project "TLG_IoT_Controller_ESP32S3_RS485_7Relay_V1.0_20261024"
+				(path "/45c90e02-47e0-461b-b25d-b363c6c70d55"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "IVS_SYMBOLS:Earth")
+		(at 234.95 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6b2121e5-5a34-41b3-9572-b40cab7c48c7")
+		(property "Reference" "#PWR02"
+			(at 234.95 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Earth"
+			(at 234.95 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 234.95 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "67c4719c-dd5a-42ec-9f30-1ec2aeea6b07")
+		)
+		(instances
+			(project "TLG_IoT_Controller_ESP32S3_RS485_7Relay_V1.0_20261024"
+				(path "/45c90e02-47e0-461b-b25d-b363c6c70d55"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "IVS_SYMBOLS:MountingHole_Pad")
+		(at 234.95 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7723f197-ee44-422f-9e4d-e0b540d91807")
+		(property "Reference" "H3"
+			(at 237.49 77.4699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 237.49 80.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 234.95 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 234.95 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7518185a-3b59-459a-a18d-80f07429e417")
+		)
+		(instances
+			(project "TLG_IoT_Controller_ESP32S3_RS485_7Relay_V1.0_20261024"
+				(path "/45c90e02-47e0-461b-b25d-b363c6c70d55"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "IVS_SYMBOLS:MountingHole_Pad")
+		(at 234.95 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a576d150-a653-40c5-abdc-1a1e2141b0f1")
+		(property "Reference" "H1"
+			(at 237.49 60.9599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 237.49 63.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 234.95 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 234.95 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "40eb41a8-ac95-41ec-8f6c-a686e23bd5c9")
+		)
+		(instances
+			(project "TLG_IoT_Controller_ESP32S3_RS485_7Relay_V1.0_20261024"
+				(path "/45c90e02-47e0-461b-b25d-b363c6c70d55"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 71.12 57.15)
+		(size 20.32 17.78)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 194 194 194 0.7803921569)
+		)
+		(uuid "16d3bf39-65b1-4e04-b843-de2d8f7c4a5e")
+		(property "Sheetname" "SDCard"
+			(at 71.12 56.4384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MicroSD.kicad_sch"
+			(at 71.12 75.5146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "UB{SPI}" bidirectional
+			(at 91.44 66.04 0)
+			(uuid "68a8a1de-dfe2-4de1-b89b-6a0760c81658")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "TLG_IoT_Controller_ESP32S3_RS485_7Relay_V1.0_20261024"
+				(path "/45c90e02-47e0-461b-b25d-b363c6c70d55"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 71.2441 34.29)
+		(size 158.6258 10.16)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 132 0 0 1)
+		)
+		(uuid "87bbeda0-374f-4b97-91b8-32094d8802c1")
+		(property "Sheetname" "PWR_24V_5V_3V3"
+			(at 71.2441 33.5784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power_ACDC_24V_5V_3V3.kicad_sch"
+			(at 71.2441 45.0346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "TLG_IoT_Controller_ESP32S3_RS485_7Relay_V1.0_20261024"
+				(path "/45c90e02-47e0-461b-b25d-b363c6c70d55"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 110.49 59.69)
+		(size 35.56 66.548)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "c0299f98-7555-4af0-aae0-db7301973fa1")
+		(property "Sheetname" "MCU_ESP32-S3-WROOM-1U_DS3231"
+			(at 109.22 57.912 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_ESP32S3_DS3231.kicad_sch"
+			(at 110.49 126.8226 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "UA{SPI}" bidirectional
+			(at 110.49 66.04 180)
+			(uuid "c4604c32-47e1-46bb-8e9e-4ce9f469e549")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UA{I2C}" bidirectional
+			(at 146.05 120.65 0)
+			(uuid "2cefb953-32b4-4cfa-a56c-f803196dc74d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UA{RS485}" bidirectional
+			(at 146.05 68.58 0)
+			(uuid "e3ee7075-8d91-4439-bcd6-deab3791fd64")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UA{HMI}" bidirectional
+			(at 146.05 116.84 0)
+			(uuid "a0206bae-baa4-4232-a9d9-cdea21f40996")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "TLG_IoT_Controller_ESP32S3_RS485_7Relay_V1.0_20261024"
+				(path "/45c90e02-47e0-461b-b25d-b363c6c70d55"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 204.47 78.486)
+		(size 25.4 47.244)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 194 194 194 1)
+		)
+		(uuid "da97e834-24c0-4f49-b2fd-e0c750118308")
+		(property "Sheetname" "OUTPUT"
+			(at 204.47 77.7744 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Relay_7CH.kicad_sch"
+			(at 204.47 126.3146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RS485{slash}A+{slash}TX" input
+			(at 204.47 81.28 180)
+			(uuid "cb471637-55e4-481b-a9a3-3dfa21081b7b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RS485{slash}B-{slash}RX" input
+			(at 204.47 85.09 180)
+			(uuid "19dfc957-a62c-496c-b408-ffaa64281f63")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UB{I2C}" bidirectional
+			(at 204.47 120.65 180)
+			(uuid "82aba247-6229-4a01-9624-6a835991e600")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UB{HMI}" bidirectional
+			(at 204.47 116.84 180)
+			(uuid "b5ff4ac5-71b9-4598-8fe5-7fc626d30add")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "TLG_IoT_Controller_ESP32S3_RS485_7Relay_V1.0_20261024"
+				(path "/45c90e02-47e0-461b-b25d-b363c6c70d55"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 160.02 63.5)
+		(size 29.21 10.16)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 194 194 194 1)
+		)
+		(uuid "f9ff0ab7-6690-43bf-aef3-778cd56cfe39")
+		(property "Sheetname" "RS485"
+			(at 160.02 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "RS485.kicad_sch"
+			(at 160.02 74.2446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RS485{slash}A+{slash}TX" output
+			(at 189.23 66.04 0)
+			(uuid "067d95de-902b-455c-a3a1-b2e44d41f3fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RS485{slash}B-{slash}RX" output
+			(at 189.23 69.85 0)
+			(uuid "d99194c1-b200-45ab-96c4-55be89b0fdb7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UB{RS485}" bidirectional
+			(at 160.02 68.58 180)
+			(uuid "5cb10e8d-9bef-415e-b19a-18ef61df9d6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "TLG_IoT_Controller_ESP32S3_RS485_7Relay_V1.0_20261024"
+				(path "/45c90e02-47e0-461b-b25d-b363c6c70d55"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
